@@ -1,0 +1,95 @@
+---
+title: "HW8_GitHub"
+author: "Lindsay Rowles"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+---
+
+## Week 1: Predictive Modeling & Processes
+
+### - Supervised vs. Unsupervised Models
+#### The biggest differences between supervised and unsupervised learning is related to outputs the model is working to predict. In supervised learning, the outcomes are known, where with unsupervised learning, the data patterns are not yet known.
+
+### - Bias-Variance Tradeoff
+#### Bias-Variance Tradeoff refers to the balance of low variance and low bias, as often a model may have low variance and high bias or high variance and low bias. Finding the appropriate balance improves model performance.
+
+---
+
+## Week 2: Data Exploration
+
+### - Data Visualization
+#### Utilizing ggplot functions in R Studio, we learned to generate line and bar plots to help us understand our data distribution visually.
+
+### - Transformation
+#### Transformation allows us to make our data easier to model and to understand. Through converting variables, normalizing, rescaling, and log transformations, we can recontextualize the data to work more seamlessly with our model.
+
+---
+
+## Week 3: Linear Regression
+
+### - Understanding Linear Regression
+#### Linear regression is a learning method that models the relationship between a continuous outcome variable and one or more predictor variables. A common example of this is predicting the number of pounds someone will lose on a certain nutriton and excercise plan in a given period of time. 
+
+### - Linear Regression Model Assumptions
+#### A point of interest when creating the models, is that there are a set of assumptions that must be met in order to properly fit the model. One such assumption is linearity; the relationship betwen the predictors and the response variable is linear. Another that we discussed was that no multicollinearity exists. This means that predict variables cannot be highly correlated with one another.
+
+---
+
+## Week 4: Classification
+
+### - Logistic Regression
+#### In this learning method, we incorporate a binary outcome variable (yes/no, 0/1). This helps us to predict the probability data catagorically.
+
+### - Confusion Matrix
+#### A confusion matrix helps us to evaluate the performance of a classifier. It shows the counts of true positives, true negatives, false positives, and false negatives. This helps us to understand the accuracy of our model.
+
+---
+
+## Week 5: Generalized Linear Models
+
+### - Poisson Regression
+#### Poisson is a discrete probability distribution that models the probability of a count based on one or more predictor variables.
+
+### - Gamma Regression
+#### Gamma regression is another generalized linear model used when the response variable is contninuous, positive and right-skewed.
+
+---
+
+## Week 6: Tree Based Models
+
+### - Decision Trees
+#### Decision trees segments predictor spaces into a number of boxes, and uses mean/mode of observations within the box to forecast. 
+
+### - Random Forests
+#### Random forests are the aggratates of average predictions of many decision trees. This method helps us reduce variance, which is common decision trees.
+
+---
+
+## Week 7: Unsupervised Methods
+
+### - K-Means Clustering
+#### K-means clustering refers to the process of clustering  data based on their similarities. This technique is used in unsupervised learning.
+
+### - Finding optimal number of clusters and determining cluster elements
+#### These are critical elements to have an effective output from the clustering algorithm. Since they are very technical, we leverage R functionality to identify the information.
+
+---
+
+## Week 8: Delivering Results
+
+### - Documentation
+#### Documentation is an essential part of communicating results. Documentation should focus on the facts (stated goals, data sources, techniques employed). It's also important to use standard terminology, and ephasize surprising or exceptional matters.
+
+### - Git and GitHub
+#### Git is a version control system that tracks changes to the code and shares them with others. This is a tool helpful to aid in collaboration, as it allows for multiple people to work on the same file at once.
+
+
+---
+
+
